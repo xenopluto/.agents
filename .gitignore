@@ -1,0 +1,3 @@
+.install-state.json
+.install-state.posix.log
+*.bak-*
